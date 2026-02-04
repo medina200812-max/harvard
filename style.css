@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.red {
+  height: 6px;
+  width: 100%;
+  background-color: rgb(191, 0, 0);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 20px;
+  align-items: start;
+}
+.info {
+  display: flex;
+  gap: 40px;
+  font-size: 18px;
+}
+
+.info p:hover {
+  font-weight: bold;
+  border-bottom: 3px solid rgb(255, 227, 19);
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.icons p:hover {
+  color: rgb(191, 0, 0);
+  border-bottom: 1px solid rgb(191, 0, 0);
+}
+.courses:hover .dropdown {
+  display: block;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  z-index: 1;
+}
+.flex {
+  width: 500px;
+  display: flex;
+  align-items: start;
+  background-color: rgb(244, 244, 244);
+  padding: 10px 20px;
+  border-radius: 20px;
+  gap: 10px;
+}
+.essentials strong {
+  color: rgb(191, 0, 0);
+}
+.essentials strong:hover {
+  border-bottom: 1px solid rgb(191, 0, 0);
+}
+.bluebackground {
+  width: 100%;
+}
+.container {
+  position: relative;
+  padding: 10px 80px;
+}
+.text1 {
+  display: flex;
+  gap: 30px;
+  font-size: 13px;
+  color: gray;
+}
+select {
+  background: none;
+  outline: none;
+  color: gray;
+}
+.digitaltransformation {
+  padding: 40px 80px;
+}
+.p1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.digitaltransformation button {
+  padding: 10px;
+  background-color: rgb(191, 0, 0);
+  color: white;
+  border: none;
+}
+.scroll{
+  display: flex;
+}
+.box {
+  border-radius: 10px;
+  border: 1px solid rgb(192, 192, 192);
+  width: 350px;
+  height: 450px;
+  
+}
